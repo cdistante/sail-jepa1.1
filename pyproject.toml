@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sail-jepa-ph"
+version = "1.1.0"
+description = "Bounded maneuver ranking with dissipative latent dynamics for simulated autonomous sailing"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "torch>=2.6"]
+authors = [{name = "Cosimo Distante"}]
+license = {file = "LICENSE"}
+
+[project.urls]
+Repository = "https://github.com/cdistante/sail-jepa1.1"
+Dataset = "https://doi.org/10.5281/zenodo.25834284"
+
+[tool.setuptools]
+packages = ["sail_jepa_ph"]

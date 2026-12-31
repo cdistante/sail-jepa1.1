@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying simulation dataset when using SAIL-JEPA v1.1."
+type: software
+title: "SAIL-JEPA v1.1: Bounded maneuver costs for autonomous sailing with dissipative latent dynamics"
+authors:
+  - family-names: Distante
+    given-names: Cosimo
+version: "1.1.0"
+date-released: "2026-12-31"
+license: MIT
+repository-code: "https://github.com/cdistante/sail-jepa1.1"
+references:
+  - type: data
+    authors:
+      - family-names: Distante
+        given-names: Cosimo
+    title: "SAIL-JEPA v1.1: Simulated maneuver costs, voyage records and model checkpoints for autonomous sailing"
+    year: 2026
+    version: "1.1.0"
+    doi: "10.5281/zenodo.25834284"
+    url: "https://doi.org/10.5281/zenodo.25834284"
